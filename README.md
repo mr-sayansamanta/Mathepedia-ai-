@@ -1,1 +1,1 @@
-# Mathepedia-ai-
+# Mathepedia-ai
